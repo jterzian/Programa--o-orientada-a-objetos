@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  color: #333;
+}
+
+.container {
+  background: #fff;
+  padding: 40px 50px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(102, 126, 234, 0.25);
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+  transition: box-shadow 0.3s ease;
+}
+
+.container:hover {
+  box-shadow: 0 20px 40px rgba(102, 126, 234, 0.35);
+}
+
+h1 {
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: #4a4a4a;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  text-align: left;
+  color: #555;
+}
+
+input[type="number"] {
+  width: 100%;
+  padding: 14px 18px;
+  font-size: 16px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  transition: border-color 0.3s ease;
+  outline-offset: 2px;
+  outline-color: transparent;
+  margin-bottom: 20px;
+}
+
+input[type="number"]:focus {
+  border-color: #667eea;
+  outline-color: #667eea;
+}
+
+button {
+  background: #667eea;
+  color: white;
+  font-weight: 700;
+  border: none;
+  border-radius: 12px;
+  padding: 14px 0;
+  width: 100%;
+  font-size: 18px;
+  cursor: pointer;
+  box-shadow: 0 8px 15px rgba(102, 126, 234, 0.3);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+  background: #5a67d8;
+  box-shadow: 0 12px 20px rgba(90, 103, 216, 0.5);
+}
+
+#resultado {
+  margin-top: 24px;
+  font-weight: 600;
+  font-size: 20px;
+  min-height: 28px;
+  border-radius: 10px;
+  padding: 15px 20px;
+  transition: background-color 0.3s ease;
+}
+
+/* Mensagens de erro */
+#resultado[style*="red"] {
+  background-color: #ffe1e1;
+  color: #d33;
+}
+
+/* Mensagens de sucesso */
+#resultado[style*="green"] {
+  background-color: #e2f5e9;
+  color: #2d7a3e;
+}
+
+/* Responsivo */
+@media (max-width: 480px) {
+  .container {
+    padding: 30px 20px;
+  }
+  
+  button {
+    font-size: 16px;
+    padding: 12px 0;
+  }
+  
+  #resultado {
+    font-size: 18px;
+  }
+}
